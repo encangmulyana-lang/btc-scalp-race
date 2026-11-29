@@ -1,8 +1,8 @@
 # BTC Scalp Race — Dip Ladder Bot
 
-[![make.fun](https://img.shields.io/badge/make.fun-btc--race--4h--20261129--1500-blue)](https://make.fun/bounty/btc-race-4h-20261129-1500)
-[![Node](https://img.shields.io/badge/node-22-green)](https://nodejs.org)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![make.fun · btc-race-4h-20261129-1500](https://make.fun/badge/btc-race-4h-20261129-1500.svg)](https://make.fun/bounty/btc-race-4h-20261129-1500?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261129-1500)
+[![rank](https://make.fun/badge/btc-race-4h-20261129-1500/encangmulyana-lang/btc-scalp-race/rank.svg)](https://make.fun/bounty/btc-race-4h-20261129-1500/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261129-1500)
+[![reward](https://make.fun/badge/btc-race-4h-20261129-1500/encangmulyana-lang/btc-scalp-race/reward.svg)](https://make.fun/bounty/btc-race-4h-20261129-1500?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261129-1500)
 
 A bot for the [make.fun BTC scalp race](https://make.fun/bounty/btc-race-4h-20261129-1500)
 (`btc-race-4h-20261129-1500`): it trades Coinbase Wrapped BTC (CBBTC) against USDC on
